@@ -1,0 +1,390 @@
+body{
+    margin: 0;
+    background-color: #F5F0E6;
+}
+.meni{
+    background-color: #2e1503;
+    text-align: center;
+    padding: 16px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1;
+}
+.meni ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.meni li {
+    display: inline;
+}
+.meni a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.meni a:hover{
+    background-color: #F5F0E6;
+    color: #2e1503;
+    padding: 10px;
+
+}
+.slikanaslovna{
+    width: 100%;
+    height: 700px;
+}
+.logo{
+    position: absolute;
+    background-color: #2e1503;
+    border-radius: 20px;
+    top: 100px;
+    left: 40%;
+}
+.dobrodosli {
+    text-align: center;
+    padding: 25px;
+    padding-bottom: 30px;
+    background-color: #F5F0E6;
+}
+.dobrodosli h1 {
+    color: #493C2E;
+    font-size: 40px;
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+.dobrodosli p {
+    margin: 30px;
+    color: #493C2E;
+    font-size: 18px;
+    line-height: 1.6;
+}
+.p1 {
+    float: right;
+    width: 480px;
+    height: auto;
+    margin-left: 20px;
+    border-radius: 20px;
+}
+.linija{
+    border: 1px solid #493C2E;
+    margin-top: 80px;
+}
+.p2 {
+    float: left;
+    width: 460px;
+    height: auto;
+    margin-right: 20px;
+    border-radius: 20px;
+}
+.dobrodosli p.jelovniktekst {
+    font-size: 23px;
+    font-style: italic;
+    font-weight: bold;
+    color: #2e1503;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.jelovnik{
+    background-color: #2e1503;
+    color: #F5F0E6;
+    padding: 15px 30px;
+    font-size: 17px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+footer {
+    background-color: #2e1503;
+    color: #F5F0E6;
+    text-align: center;
+    padding: 35px;
+}
+.slikejelovnik {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.hrana {
+    width: 40%;
+    height: 300px;
+    border-radius: 15px;
+}
+.male {
+    display: inline-block;
+}
+#hrana1, #hrana2 {
+    width: 200px;
+    height: 140px;
+    border-radius: 15px;
+    display: block;
+    margin: 5px 10px;
+}
+.pivara {
+    padding: 30px;
+    margin-top: 80px;
+    margin-left: 40px;
+    margin-right: 40px;
+    margin-bottom: 40px;
+    
+}
+#piva {
+    float: right;
+    width: 45%;
+    height: auto;
+    border-radius: 15px;
+    margin-left: 30px;
+}
+.pivara p {
+    color: #493C2E;
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: left;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+.pivara h1 {
+    color: #493C2E;
+    font-size: 40px;
+    font-family: Georgia, serif;
+    font-style: italic;
+    text-align: left;
+}
+.vrste-piva {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.pivo {
+    display: inline-block;
+    width: 28%;
+    margin: 1%;
+    vertical-align: top;
+}
+.pivo img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+.pivo p {
+    color: #493C2E;
+    font-size: 17px;
+    line-height: 1.6;
+}
+.kontaktceo {
+    margin-top: 20px;
+    padding: 30px;
+}
+.kontakt {
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+    padding: 30px;
+}
+.kontakt h1 {
+    color: #2e1503;
+    font-size: 40px;
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+.kontakt form {
+    background-color: #eee5d6;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: left;
+}
+.kontakt label {
+    display: block;
+    color: #493C2E;
+    font-size: 16px;
+    margin-bottom: 8px;
+    margin-top: 15px;
+}
+.kontakt input {
+    width: 95%;
+    padding: 12px;
+    border: 1px solid #b9a995;
+    border-radius: 8px;
+    font-size: 15px;
+}
+.kontakt textarea {
+    width: 95%;
+    padding: 12px;
+    border: 1px solid #b9a995;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial;
+}
+.kontakt button {
+    background-color: #2e1503;
+    color: #F5F0E6;
+    padding: 14px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.kontakt button:hover {
+    background-color: #493C2E;
+}
+.sobe {
+    text-align: center;
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 70px;
+}
+.sobe h1 {
+    color: #2e1503;
+    font-size: 40px;
+    font-family: Georgia, serif;
+    font-style: italic;
+    margin-bottom: 40px;
+}
+.sobe p {
+    color: #493C2E;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+#sobekraj {
+    font-style: italic;
+    font-weight: bold;
+    color: #2e1503;
+    margin-top: 40px;
+}
+.galerija {
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 60px;
+}
+.galerija h2 {
+    color: #2e1503;
+    font-size: 35px;
+    font-family: Georgia, serif;
+    font-style: italic;
+    margin-bottom: 35px;
+}
+.slikesoba {
+    text-align: center;
+}
+.slikesoba img {
+    width: 28%;
+    height: 250px;
+    margin: 10px;
+    border-radius: 15px;
+}
+.jelovnik:hover {
+    background-color: #493C2E;
+    transform: scale(1.05);
+}
+.pivo img:hover {
+    transform: scale(1.05);
+}
+p, h1 {
+    animation: savtekst 1.5s ease;
+}
+@keyframes savtekst {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+.p1, .p2 {
+    animation: rotacija linear both;
+    animation-timeline: view(block);
+    animation-range: entry 0% entry 100%;
+}
+@keyframes rotacija {
+    from {transform: rotate(0deg);}
+    to {transform: rotate(360deg);}
+}
+.slikesoba img {
+    animation: pojavljivanje 3s ease;
+}
+@keyframes pojavljivanje {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0);}
+}
+.meni label {
+    display: none;
+}
+#meniburger {
+    display: none;
+}
+@media screen and (max-width: 900px) {
+    .meni { text-align: right; }
+    .meni label {
+        display: block;
+        color: white;
+        font-size: 26px;
+        cursor: pointer;
+    }
+    .meni ul { display: none; }
+    #meniburger:checked ~ ul { display: block; }
+    .meni li { display: block; margin: 12px; }
+    .meni a { display: block; }
+    .slikanaslovna { height: 500px; }
+    .logo { width: 300px; left: 0; right: 0; margin: auto; }
+    .p1, .p2 {
+        float: none;
+        display: block;
+        width: 80%;
+        height: auto;
+        margin: 20px auto;
+    }
+    .pivara { margin: 60px 20px 30px; padding: 20px; }
+    .pivo { width: 45%; }
+    .sobe { margin-left: 40px; margin-right: 40px; }
+    .slikesoba img { width: 42%; height: 220px; }
+    .kontakt { width: 90%; padding: 20px; }
+}
+@media screen and (max-width: 600px) {
+    .slikanaslovna { height: 350px; }
+    .logo { width: 150px; left: 0; right: 0; margin: auto; }
+    .dobrodosli { padding: 15px; }
+    .dobrodosli h1 { font-size: 30px; }
+    .dobrodosli p { font-size: 16px; margin: 15px; }
+    .p1, .p2 {
+        width: 100%;
+        height: auto;
+        float: none;
+        margin: 15px 0;
+    }
+    .hrana { width: 100%; height: auto; }
+    #hrana1, #hrana2 {
+        display: inline-block;
+        width: 45%;
+        height: 120px;
+    }
+    .pivara { margin: 60px 10px 20px; padding: 10px; }
+    #piva {
+        float: none;
+        width: 100%;
+        height: auto;
+        margin-bottom:  20px;
+        margin: 0;
+    }
+    .pivara h1, .sobe h1, .kontakt h1 { font-size: 30px; }
+    .pivara p, .sobe p { font-size: 16px; text-align: justify; }
+    .pivo {
+        display: block;
+        width: 90%;
+        margin: 20px auto;
+    }
+    .sobe { margin: 60px 20px 30px; }
+    .sobe h1 { margin-top: 20px; padding-top: 20px; }
+    .slikesoba img {
+        width: 90%;
+        height: auto;
+        margin: 10px 0;
+    }
+    .kontaktceo { padding: 10px; }
+    .kontakt { width: 100%; padding: 10px; }
+    .kontakt h1 { margin-top: 20px; padding-top: 20px; }
+    .kontakt form { padding: 20px; }
+    .kontakt input, .kontakt textarea { width: 90%; }
+    .kontakt button { display: block; margin: 20px auto; }
+    footer { padding: 20px; font-size: 14px; }
+}
